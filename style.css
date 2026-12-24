@@ -47,7 +47,8 @@ nav {
     background: var(--ink);
     color: var(--white);
 }
-.logo-img { display: block; max-height: 100px; max-width: 300px; }
+.logo-back { display: flex; align-items: center; gap: 12px; font-size: 24px; font-weight: 800; }
+.logo-img { display: block; width: 56px; height: 56px; }
 .nav-links { display: flex; list-style: none; margin: 0; padding: 0; gap: 1.5rem; }
 .nav-links a { font-weight: bold; }
 .nav-links a:hover { color: var(--orange); }
